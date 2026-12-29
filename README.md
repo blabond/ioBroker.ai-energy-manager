@@ -208,7 +208,7 @@ If a command is not applied, verify that the selected ioBroker state is writable
 
 MIT License
 
-Copyright (c) 2026 Christoph Böhrs
+Copyright (c) 2026-2027 Christoph Böhrs
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
